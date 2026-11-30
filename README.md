@@ -171,7 +171,7 @@ También se exportaron otros objetos que **no se incluyen en el repositorio** po
 
 Ojo: estos archivos no hay que abrirlos fuera de una máquina aislada.
 
-## 8. Lo que aprendí
+## 8. Aprendi
 
 Lo principal es que Wireshark, bien configurado, sirve para monitorizar y detectar actividad maliciosa en una red. Lo que más me llevo de la actividad:
 
@@ -184,24 +184,6 @@ Lo principal es que Wireshark, bien configurado, sirve para monitorizar y detect
 
 En resumen, el flujo sería: configurar la vista, filtrar el ruido, identificar hosts y usuarios, seguir las comunicaciones sospechosas, exportar objetos y sacar los IoC.
 
-## 9. Pendientes
-
-Faltan los tutoriales 5 (descifrar HTTPS) y 6 (Trickbot) porque no había capturas ni pantallazos en la carpeta. Para completarlos habría que bajar los pcaps de Unit 42, hacer los pasos y agregar los pantallazos.
-
-## 10. Actualizar el repositorio
-
-Como la carpeta ya es un repositorio Git y el historial quedó reescrito (se eliminaron los archivos maliciosos del commit anterior), para subir la versión limpia hay que forzar el push:
-
-```
-cd C:\Users\Alumno\Downloads\ValentinLagoValdez-Wireshark
-git push --force origin master
-```
-
-Es seguro hacerlo con `--force` porque el repositorio es nuevo y solo lo tenés vos. Si GitHub pide credenciales, poné tu usuario y un **Personal Access Token** como contraseña.
-
-El link del entregable queda:
-
-```
 https://github.com/lentinva024/ValentinL-Wireshark
 ```
 
